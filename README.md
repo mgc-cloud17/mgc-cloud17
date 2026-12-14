@@ -32,5 +32,5 @@ Software Development Engineering student (graduating August 2027) focused on **C
 
 ### 📫 Connect
 
-- **LinkedIn:** [linkedin.com/in/TU-USUARIO-AQUI](https://www.linkedin.com/) *(reemplaza con tu enlace)*
+- **LinkedIn:** [linkedin.com/in/mgc-cloud](https://www.linkedin.com/)
 - **Location:** Mexico City Metropolitan Area — **Open to relocation nationwide & remote opportunities**
